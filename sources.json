@@ -1,6 +1,7 @@
 {
   "description": "本仓库的猫爪 JS 源端点注册清单。validate.py 每 12 小时验证一次，自动把第一个可用端点同步到根目录 index.js + index.js.md5。",
   "version": 1,
+  "self_hosted": true,
   "endpoints": [
     {
       "label": "作者主线",
