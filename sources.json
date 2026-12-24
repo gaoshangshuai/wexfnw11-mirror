@@ -1,0 +1,26 @@
+{
+  "description": "本仓库的猫爪 JS 源端点注册清单。validate.py 每 12 小时验证一次，自动把第一个可用端点同步到根目录 index.js + index.js.md5。",
+  "version": 1,
+  "endpoints": [
+    {
+      "label": "作者主线",
+      "fill_url": "https://9280.kstore.vip/cat/index.js.md5",
+      "js_url": "https://9280.kstore.vip/cat/index.js"
+    },
+    {
+      "label": "备用镜像 Darklessing/niuer",
+      "fill_url": "https://gh-proxy.org/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/niuer/index.js.md5",
+      "js_url": "https://gh-proxy.org/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/niuer/index.js"
+    },
+    {
+      "label": "备用直连 Darklessing/niuer",
+      "fill_url": "https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/niuer/index.js.md5",
+      "js_url": "https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/niuer/index.js"
+    },
+    {
+      "label": "备用镜像 git8477/wexfnw",
+      "fill_url": "https://raw.githubusercontent.com/git8477/wexfnw/refs/heads/main/index.js.md5",
+      "js_url": "https://raw.githubusercontent.com/git8477/wexfnw/refs/heads/main/index.js"
+    }
+  ]
+}
