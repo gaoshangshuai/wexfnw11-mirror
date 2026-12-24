@@ -49,7 +49,7 @@ var index_config_default = {
     url: ""
   },
   wogg: {
-    url: ""
+    url: "https://www.wogg.net"
   },
   leijing: {
     url: ""
