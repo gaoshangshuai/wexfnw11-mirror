@@ -9,7 +9,7 @@
 https://raw.githubusercontent.com/<你的用户名>/wexfnw11-mirror/main/index.js.md5
 ```
 
-- 最近验证：2026-12-24 08:37:53（北京时间）
+- 最近验证：2026-12-24 08:50:58（北京时间）
 - 当前启用：`作者主线` · https://9280.kstore.vip/cat/index.js.md5
 - 验证层级：①地址可达（失败间隔重试一次）②内容是真 JS 并计算 MD5 ③仅在 Actions 内 `node --check` 解析，不实跑不可信 JS。
 
@@ -19,8 +19,8 @@ https://raw.githubusercontent.com/<你的用户名>/wexfnw11-mirror/main/index.j
 |---|---|---:|---|---|---|
 | 地址活 · JS有效（未实跑） | 作者主线 | 13.4 KB | `e91c410b471e34ed52604bb5bc2b458d` | 是 | JS 特征校验通过 |
 | 地址活 · JS有效（未实跑） | 备用镜像 Darklessing/niuer | 6.36 MB | `8a8f9f95f29e4b55ecb8f89cdaef129c` | 是 | JS 特征校验通过 |
-| 未确认（连不上或被拦截） | 备用直连 Darklessing/niuer | - | `-` | 否 | URLError: <urlopen error Tunnel connection failed: 502 Bad Gateway>；URLError: <urlopen error Tunnel connection failed: 502 Bad Gateway> |
-| 未确认（连不上或被拦截） | 备用镜像 git8477/wexfnw | - | `-` | 否 | URLError: <urlopen error Tunnel connection failed: 502 Bad Gateway>；URLError: <urlopen error Tunnel connection failed: 502 Bad Gateway> |
+| 地址活 · JS有效（未实跑） | 备用直连 Darklessing/niuer | 6.36 MB | `8a8f9f95f29e4b55ecb8f89cdaef129c` | 是 | JS 特征校验通过 |
+| 地址活 · JS有效（未实跑） | 备用镜像 git8477/wexfnw | 13.4 KB | `e91c410b471e34ed52604bb5bc2b458d` | 是 | JS 特征校验通过 |
 
 ## 自维护方式
 
