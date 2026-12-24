@@ -9,7 +9,7 @@ from pathlib import Path
 
 BASE = "http://ossduo.baicanuc.cn/ossfiles/1768320816"
 FALLBACK_BASE = "http://ossone.baicanuc.cn/ossfiles/1768320816"
-FILES = ("ioswex.txt", "guangya.txt", "aibaidu001.txt", "quarknew.txt")
+FILES = ("api.txt", "ioswex.txt", "guangya.txt", "aibaidu001.txt", "quarknew.txt")
 CFG_DIR = Path(__file__).resolve().parent / "cfg"
 TIMEOUT = 20
 
