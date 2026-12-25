@@ -9,7 +9,7 @@
 https://raw.githubusercontent.com/<你的用户名>/wexfnw11-mirror/main/index.js.md5
 ```
 
-- 最近验证：2026-12-25 02:44:46（北京时间）
+- 最近验证：2026-12-25 14:00:03（北京时间）
 - 最近验证到的可用端点：`作者主线` · https://9280.kstore.vip/cat/index.js.md5（仅作备用参考，不自动替换主包）
 - 验证层级：①地址可达（失败间隔重试一次）②内容是真 JS 并计算 MD5 ③仅在 Actions 内 `node --check` 解析，不实跑不可信 JS。
 
