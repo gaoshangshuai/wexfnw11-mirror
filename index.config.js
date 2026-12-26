@@ -51,6 +51,9 @@ var index_config_default = {
   wogg: {
     url: "https://www.wogg.net"
   },
+  huban: {
+    url: "http://103.217.192.130:16969"
+  },
   leijing: {
     url: ""
   },
