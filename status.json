@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27 13:45:50",
+  "generated_at": "2026-12-28 02:04:51",
   "timezone": "Asia/Shanghai",
   "validation": {
     "level": "address_and_js_content",
@@ -34,40 +34,46 @@
       "label": "备用镜像 Darklessing/niuer",
       "fill_url": "https://gh-proxy.org/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/niuer/index.js.md5",
       "js_url": "https://gh-proxy.org/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/niuer/index.js",
-      "status": "alive",
-      "status_label": "地址活 · JS有效（未实跑）",
-      "failure_kind": null,
-      "http_status": 200,
-      "size": 6663991,
-      "md5": "8a8f9f95f29e4b55ecb8f89cdaef129c",
-      "declared_md5": "8a8f9f95f29e4b55ecb8f89cdaef129c",
-      "md5_match": true,
-      "attempts": 1,
-      "errors": [],
-      "validation_detail": "JS 特征校验通过",
+      "status": "dead",
+      "status_label": "失效（地址不存在）",
+      "failure_kind": "http_not_found",
+      "http_status": 404,
+      "size": 0,
+      "md5": null,
+      "declared_md5": null,
+      "md5_match": false,
+      "attempts": 2,
+      "errors": [
+        "HTTP 404",
+        "HTTP 404"
+      ],
+      "validation_detail": "HTTP 404；HTTP 404",
       "runtime": {
-        "status": "syntax_ok",
-        "detail": "Actions 内 node --check 通过（未实跑）"
+        "status": "not_run",
+        "detail": "无 JS 内容可做语法检查"
       }
     },
     {
       "label": "备用直连 Darklessing/niuer",
       "fill_url": "https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/niuer/index.js.md5",
       "js_url": "https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/niuer/index.js",
-      "status": "alive",
-      "status_label": "地址活 · JS有效（未实跑）",
-      "failure_kind": null,
-      "http_status": 200,
-      "size": 6663991,
-      "md5": "8a8f9f95f29e4b55ecb8f89cdaef129c",
-      "declared_md5": "8a8f9f95f29e4b55ecb8f89cdaef129c",
-      "md5_match": true,
-      "attempts": 1,
-      "errors": [],
-      "validation_detail": "JS 特征校验通过",
+      "status": "dead",
+      "status_label": "失效（地址不存在）",
+      "failure_kind": "http_not_found",
+      "http_status": 404,
+      "size": 0,
+      "md5": null,
+      "declared_md5": null,
+      "md5_match": false,
+      "attempts": 2,
+      "errors": [
+        "HTTP 404",
+        "HTTP 404"
+      ],
+      "validation_detail": "HTTP 404；HTTP 404",
       "runtime": {
-        "status": "syntax_ok",
-        "detail": "Actions 内 node --check 通过（未实跑）"
+        "status": "not_run",
+        "detail": "无 JS 内容可做语法检查"
       }
     },
     {
